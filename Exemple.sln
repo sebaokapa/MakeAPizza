@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LanternHollow", "LanternHollow.csproj", "{9a1808a6-94b1-08e6-e1a8-06495a14e1f4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LanternHollow.Tests.EditMode", "LanternHollow.Tests.EditMode.csproj", "{bc315fc7-a649-8552-fa13-6facd81bfd64}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{8481b5ac-30bc-2fb3-29ea-e402e80f9784}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9a1808a6-94b1-08e6-e1a8-06495a14e1f4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9a1808a6-94b1-08e6-e1a8-06495a14e1f4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{bc315fc7-a649-8552-fa13-6facd81bfd64}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{bc315fc7-a649-8552-fa13-6facd81bfd64}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8481b5ac-30bc-2fb3-29ea-e402e80f9784}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8481b5ac-30bc-2fb3-29ea-e402e80f9784}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
